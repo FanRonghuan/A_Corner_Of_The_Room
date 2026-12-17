@@ -6,7 +6,7 @@
  width:clamp(99px,14vw,167px);height:clamp(82px,13vh,119px);cursor:pointer;touch-action:manipulation;
  display:grid;place-items:center;border-radius:50%;
 }
-#curtain-entry .knot-art{width:100%;height:auto;overflow:visible;filter:drop-shadow(0 4px 5px #49302755);transform:rotate(-2deg);transition:transform .25s ease}
+#curtain-entry .knot-art{width:100%;height:auto;overflow:visible;pointer-events:none;filter:drop-shadow(0 4px 5px #49302755);transform:rotate(-2deg);transition:transform .25s ease}
 #curtain-entry .entry-knot:hover .knot-art{transform:rotate(2deg) scale(1.04)}
 #curtain-entry .entry-knot:focus-visible{outline:2px solid #fff0d5;outline-offset:-8px}
 #curtain-entry .knot-label{
@@ -23,10 +23,21 @@
 @media(prefers-reduced-motion:reduce){#curtain-entry .knot-art{transition:none}}
 
 #curtain-entry{touch-action:none;overscroll-behavior:none}
-#curtain-entry .entry-knot{pointer-events:none;cursor:default;width:clamp(77px,9vw,117px);height:auto;transform:translate(-50%,-46.6%)}
+#curtain-entry .entry-knot{width:clamp(77px,9vw,117px);height:auto;transform:translate(-50%,-46.6%)}
+#curtain-entry .entry-knot:disabled{pointer-events:none}
 #curtain-entry .knot-art{filter:drop-shadow(0 3px 2px #533c2b44);transition:transform .1s linear}
 #curtain-entry .entry-scroll-mark{position:absolute;bottom:max(17px,env(safe-area-inset-bottom));left:50%;width:22px;height:29px;transform:translateX(-50%);color:#fff2d5cc;pointer-events:none;animation:entryHush 2.6s ease-in-out infinite}
 #curtain-entry .entry-scroll-mark svg{display:block;width:100%;height:100%}
 #curtain-entry[data-phase="opening"] .entry-scroll-mark{opacity:0;animation:none}
 @keyframes entryHush{0%,100%{opacity:.42;transform:translate(-50%,0)}50%{opacity:.83;transform:translate(-50%,4px)}}
 @media(prefers-reduced-motion:reduce){#curtain-entry .entry-scroll-mark{animation:none;opacity:.78}}
+
+/* The rope pivots at the fixed hook; the button hit area stays still. */
+#curtain-entry .entry-plaque{all:unset;box-sizing:border-box;position:absolute;z-index:2;left:50%;top:var(--entry-plaque-top,8%);transform:translateX(-50%);
+ width:clamp(130px,18.4vw,254px);display:block;cursor:pointer;touch-action:manipulation;user-select:none;border-radius:9px}
+#curtain-entry .entry-plaque-art{width:100%;height:auto;display:block;overflow:visible;pointer-events:none}
+#curtain-entry .entry-plaque-swing{transform-origin:130px 9px;transform-box:view-box;will-change:transform}
+#curtain-entry .entry-plaque:focus-visible{outline:1.5px solid #fff4dc;outline-offset:3px}
+#curtain-entry .entry-plaque:hover .entry-plaque-art{filter:brightness(1.035)}
+#curtain-entry[data-phase="opening"] .entry-plaque{pointer-events:none}
+@media(max-width:460px){#curtain-entry .entry-plaque{width:clamp(110px,33vw,145px)}}
