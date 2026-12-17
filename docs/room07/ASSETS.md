@@ -7,3 +7,7 @@
 ## Note handwriting font
 
 - LXGW WenKai Lite Regular v1.530, from [the official upstream release](https://github.com/lxgw/LxgwWenKai-Lite/releases/tag/v1.530). The font is converted to WOFF for web delivery, with the original glyph coverage, and distributed with its [SIL Open Font License and copyright notices](fonts/OFL.txt).
+
+## Project wordmark
+
+- Custom bookplate lettering composed from [Fraunces](https://github.com/undercasetype/Fraunces) by Undercase Type, licensed under SIL OFL 1.1. The site serves the outlined SVG wordmark, not the Fraunces font files.

@@ -100,13 +100,19 @@ footer{flex:1;align-content:center;gap:20px 6px}
 #sheet{top:1%;bottom:1%}
 }
 @media(prefers-reduced-motion:reduce){#sheet{animation:none}}
+
+.room-wordmark{flex:0 1 clamp(150px,17vw,226px);min-width:0;line-height:0;filter:drop-shadow(0 1px 2px #3a261f70)}
+.room-wordmark img{display:block;width:100%;height:auto}
+header nav{flex-shrink:0}
+@media(max-width:760px){.room-wordmark{flex-basis:clamp(114px,28vw,163px)}}
+@media(max-width:420px){header nav button{padding-inline:5px;font-size:11px}}
 </style>
 </head>
 <body>
 <div id="app">
 <main>
 <canvas aria-label="A Corner of the Room。拖动改变视角，点击桌面物品互动。"></canvas>
-<header><h1 lang="en">A Corner of the Room</h1><nav>
+<header><h1 lang="en" class="room-wordmark"><img src="./brand/bookplate.svg" alt="A Corner of the Room" fetchpriority="high"></h1><nav>
 <button id="guide" aria-pressed="false">看玩法</button><button id="focus">看唱机</button><button id="notesButton">便签</button><button id="reset">全景</button>
 </nav></header>
 <div id="tags" hidden></div><div id="hint" hidden></div><div id="toast" hidden role="status"></div>
