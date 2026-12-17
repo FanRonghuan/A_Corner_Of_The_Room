@@ -2,7 +2,7 @@
 
 一间可以自己放唱片的 3D 小房间。拨动唱针、点亮台灯，或者在便签板上给今天留一句话。
 
-**[进入唱片室 ↗](https://fanronghuan.github.io/Retro-cyber-radio/room07/)** · [素材与授权](docs/room07/ASSETS.md)
+**[进入唱片室 ↗](https://fanronghuan.github.io/a-corner-of-the-room/room07/)** · [素材与授权](docs/room07/ASSETS.md)
 
 ## 进屋后可以做什么
 
