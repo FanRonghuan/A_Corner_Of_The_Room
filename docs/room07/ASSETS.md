@@ -1,5 +1,9 @@
 # Room 07 public sample edition
 - The interactive scene retains its original client code and Three.js MIT notice.
 - All seven sample recordings were synthesized specifically for this edition. Artwork was drawn as SVG, and the timed text was written for the room. Timed text is descriptive captions, not sung lyrics.
-- The public version does not include the private-library recordings, third-party covers or lyrics, or the embedded handwriting font. The notebook uses locally installed system fonts.
+- The public version does not include the private-library recordings, third-party covers or lyrics, or the previous proprietary handwriting font.
 - The desktop source and its private listening library were not modified.
+
+## Note handwriting font
+
+- LXGW WenKai Lite Regular v1.530, from [the official upstream release](https://github.com/lxgw/LxgwWenKai-Lite/releases/tag/v1.530). The font is converted to WOFF for web delivery, with the original glyph coverage, and distributed with its [SIL Open Font License and copyright notices](fonts/OFL.txt).
