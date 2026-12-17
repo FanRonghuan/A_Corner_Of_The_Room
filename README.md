@@ -23,3 +23,7 @@ The `No More` track is credited to Kulluh via Zapsplat under the Standard Licens
 
 See `AGENTS.md` and `docs/HANDOFF.md` before making future changes.
 
+## Room 07: 放学后的唱片室
+
+独立的 3D 互动唱片室，包含唱片浏览、音乐控制、昼夜切换、便签和同步文字。
+[在线试玩](https://fanronghuan.github.io/Retro-cyber-radio/room07/) · [Room 07 HTML](docs/room07/index.html)；素材说明见 [ASSETS](docs/room07/ASSETS.md)。
