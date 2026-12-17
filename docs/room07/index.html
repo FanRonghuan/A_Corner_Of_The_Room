@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>放学后的唱片室 · Room 07</title><meta name="description" content="可交互的 3D 唱片室：选择唱片、播放示例曲、切换昼夜和留下便签。公开试玩使用原创示例素材。"><link rel="icon" href="data:,">
+<title>A Corner of the Room</title><meta name="description" content="可交互的 3D 唱片室：选择唱片、播放示例曲、切换昼夜和留下便签。公开试玩使用原创示例素材。"><link rel="icon" href="data:,">
 <style>
 *{box-sizing:border-box}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
@@ -80,7 +80,7 @@ input{margin:0;min-width:40px;height:4px}
 #lines button{display:block;text-align:left;width:100%;font-size:16px;padding:10px 3px;line-height:1.38;border-bottom:1px solid #b9805726;color:#6e5952}
 #lines button.on{color:#c33912;background:#ffddae}
 @media(max-width:760px){
-header{padding:15px 10px}h1{font-size:19px}h1 small{font-size:8px;letter-spacing:.13em}
+header{padding:15px 10px}h1{font-size:19px;line-height:1.05;text-wrap:balance}
 nav{gap:4px}nav button{font-size:12px;min-height:33px;padding:7px 10px}
 footer{display:grid;grid-template-columns:1fr auto;gap:12px 6px;padding:13px 16px max(20px,env(safe-area-inset-bottom))}
 .info{width:auto;gap:9px}#art{width:38px}#artist{font-size:11px}#title{font-size:15px}
@@ -105,8 +105,8 @@ footer{flex:1;align-content:center;gap:20px 6px}
 <body>
 <div id="app">
 <main>
-<canvas aria-label="放学后的唱片室。拖动改变视角，点击桌面物品互动。"></canvas>
-<header><h1>Room 07<small>放学后的唱片室</small></h1><nav>
+<canvas aria-label="A Corner of the Room。拖动改变视角，点击桌面物品互动。"></canvas>
+<header><h1 lang="en">A Corner of the Room</h1><nav>
 <button id="guide" aria-pressed="false">看玩法</button><button id="focus">看唱机</button><button id="notesButton">便签</button><button id="reset">全景</button>
 </nav></header>
 <div id="tags" hidden></div><div id="hint" hidden></div><div id="toast" hidden role="status"></div>
