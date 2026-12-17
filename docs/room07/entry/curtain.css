@@ -1,0 +1,32 @@
+#curtain-entry[hidden]{display:none!important}
+#curtain-entry{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate}
+#curtain-entry .entry-scene{position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 55%;display:block;pointer-events:none}
+#curtain-entry .entry-knot{
+ all:unset;box-sizing:border-box;position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);
+ width:clamp(99px,14vw,167px);height:clamp(82px,13vh,119px);cursor:pointer;touch-action:manipulation;
+ display:grid;place-items:center;border-radius:50%;
+}
+#curtain-entry .knot-art{width:100%;height:auto;overflow:visible;filter:drop-shadow(0 4px 5px #49302755);transform:rotate(-2deg);transition:transform .25s ease}
+#curtain-entry .entry-knot:hover .knot-art{transform:rotate(2deg) scale(1.04)}
+#curtain-entry .entry-knot:focus-visible{outline:2px solid #fff0d5;outline-offset:-8px}
+#curtain-entry .knot-label{
+ position:absolute;top:102%;left:50%;transform:translateX(-50%);white-space:nowrap;
+ font-size:12px;line-height:1.2;letter-spacing:.2em;color:#5b3e31;
+ padding:7px 10px 7px 12px;background:#fff3dfc7;border:1px solid #fff8e9a0;border-radius:22px
+}
+#curtain-entry .entry-skip{
+ position:absolute;right:max(20px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));
+ border:0;border-radius:999px;padding:7px 11px;background:#3c282158;color:#fff3d8;font-size:12px;cursor:pointer;
+}
+#curtain-entry .entry-skip:focus-visible{outline:2px solid #fff2d7;outline-offset:2px}
+@media(max-width:480px){#curtain-entry .entry-skip{right:12px;bottom:max(12px,env(safe-area-inset-bottom));font-size:11px}.knot-label{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#curtain-entry .knot-art{transition:none}}
+
+#curtain-entry{touch-action:none;overscroll-behavior:none}
+#curtain-entry .entry-knot{pointer-events:none;cursor:default;width:clamp(77px,9vw,117px);height:auto;transform:translate(-50%,-46.6%)}
+#curtain-entry .knot-art{filter:drop-shadow(0 3px 2px #533c2b44);transition:transform .1s linear}
+#curtain-entry .entry-scroll-mark{position:absolute;bottom:max(17px,env(safe-area-inset-bottom));left:50%;width:22px;height:29px;transform:translateX(-50%);color:#fff2d5cc;pointer-events:none;animation:entryHush 2.6s ease-in-out infinite}
+#curtain-entry .entry-scroll-mark svg{display:block;width:100%;height:100%}
+#curtain-entry[data-phase="opening"] .entry-scroll-mark{opacity:0;animation:none}
+@keyframes entryHush{0%,100%{opacity:.42;transform:translate(-50%,0)}50%{opacity:.83;transform:translate(-50%,4px)}}
+@media(prefers-reduced-motion:reduce){#curtain-entry .entry-scroll-mark{animation:none;opacity:.78}}

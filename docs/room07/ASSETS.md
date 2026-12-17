@@ -11,3 +11,9 @@
 ## Project wordmark
 
 - Custom bookplate lettering composed from [Fraunces](https://github.com/undercasetype/Fraunces) by Undercase Type, licensed under SIL OFL 1.1. The site serves the outlined SVG wordmark, not the Fraunces font files.
+
+## Curtain entrance and note stationery
+
+The entrance and its foreground plant are rendered with original SVG and code. The note and clip illustrations are cutouts from references supplied for this project; the clip reference sheet is marked @墨小左. The underlying artwork remains credited to its original creators and is not covered by the software or font licenses. Reference sheets and local test captures are not bundled.
+
+- [YShi-Written](https://github.com/Steve-Yuu/YShi-Written) and [Caveat](https://github.com/googlefonts/caveat) are used for the note handwriting, under SIL OFL 1.1. Original notices: [YShi-Written](fonts/YShi-Written-OFL.txt), [Caveat](fonts/Caveat-OFL.txt). LXGW WenKai Lite remains the fallback.
